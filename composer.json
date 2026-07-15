@@ -1,0 +1,10 @@
+{
+  "name": "solid-principles/examples",
+  "description": "Simple PHP examples for each SOLID principle",
+  "require": {},
+  "autoload": {
+    "psr-4": {
+      "App\\": "src/"
+    }
+  }
+}
